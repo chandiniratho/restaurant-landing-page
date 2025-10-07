@@ -1,0 +1,341 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+   font-family: system-ui, sans-serif;
+  overflow-x: hidden;
+} 
+html {
+  scroll-behavior: smooth;
+  font-size: 100%;
+}
+
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #ff7070;
+  
+  padding: 1.0rem 0;
+  position: relative;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  width: 89%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Navbar Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3.5rem; /* Equal spacing between items */
+   margin-left: 5rem;
+    font-family: 'Playfair Display', serif;
+ 
+   
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #000; /* true black like the screenshot */
+  font-family: 'Playfair Display', serif; /* matches your screenshot’s font */
+  font-weight: 700; /* bold but not extra heavy */
+  font-size: 1.15rem; /* balanced thickness and proportion */
+  letter-spacing: 2px; /* subtle spacing for elegant look */
+  transition: color 0.3s ease;
+}
+
+
+.nav-links li a:hover {
+  color: #ffffff;
+}
+
+/* Menu Icon */
+.menu-icon {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.menu-icon img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  margin-right: 10rem;
+}
+
+
+/* Hero Section */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  min-height: 100vh;
+  margin-bottom: 1rem; /* white gap */
+}
+
+.hero-text {
+  flex: 1 1 50%;
+  padding: 3rem 5rem;
+  background: linear-gradient(to right, #f9f6b6, #fbc3c3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 3.5rem;
+  letter-spacing: 3px;
+
+  color: #222;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  color: #111;
+  word-wrap: break-word;
+}
+
+.hero-text button {
+  background-color: #ec6767;
+  color: #fff;
+  border: none;
+  padding: 0.9rem 2rem;
+  font-size: 0.9rem;
+  margin-top: 2.0rem;
+  cursor: pointer;
+   width: 220px;
+   border-radius: 0; 
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.hero-text button:hover {
+  transform: scale(1.05);
+  background-color: #e65a4f;
+}
+
+.hero-image {
+  flex: 1 1 50%;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Image & Text Section */
+/* Image & Text Section */
+.image-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 13%;
+  background: linear-gradient(to right, #fde6b6, #fbc3f3);
+  flex-wrap: wrap;
+ 
+}
+
+/* Grid of Images */
+.image-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Left + Right columns */
+  grid-template-rows: repeat(2, 1fr); /* Two rows on left */
+  gap: 1.5rem;
+  flex: 1 1 50%;
+  
+  
+}
+
+/* Left column: two stacked images */
+.grid-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  grid-column: 1;
+  grid-row: span 2;
+}
+
+.grid-left img {
+     flex: 1;    
+  width: 90%;
+  height: 60%;
+  aspect-ratio: 1 / 1;   /* Makes square images like screenshot */
+  object-fit: cover;
+  border-radius: 0px;
+}
+
+/* Right column: one tall image */
+.grid-right {
+  grid-column: 2;
+  grid-row: 1 / span 2; /* Spans both rows */
+}
+
+.grid-right img {
+  width: 90%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0px;
+}
+
+
+/* Text Box */
+.text-box {
+  flex: 1 1 45%;
+  background: #ff7070;  /* Coral red box */
+  padding: 3rem 3rem;
+  margin-left: 2rem;
+  color: #000;
+  
+}
+
+.text-box .small-title {
+  font-size: 0.9rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.text-box h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+  color: #111;
+}
+.cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px; /* space between text and arrow */
+  text-decoration: none;
+  
+  font-size: 14px; /* adjust if screenshot has different size */
+  color:#111; /* adjust based on your design */
+}
+
+.cta-link .arrow-icon {
+  width: 18px;   /* adjust according to screenshot */
+  height: 18px;  /* keep square for arrow */
+  object-fit: contain;
+}
+
+.text-box .cta-link {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #222;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s ease;
+}
+
+.text-box .cta-link:hover {
+  transform: translateX(5px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .image-text {
+    flex-direction: column;
+    padding: 3rem 4%;
+  }
+  .text-box {
+    margin-left: 0;
+    margin-top: 2rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .image-grid {
+    flex-direction: column;
+  }
+  .grid-right {
+    order: -1;
+  }
+}
+
+
+/* Responsive Design */
+
+/* Tablet View */
+@media (max-width: 1024px) {
+  .hero-text {
+    padding: 3rem;
+  }
+  .hero-text h1 {
+    font-size: 2.5rem;
+  }
+  .nav-links {
+    gap: 1.5rem;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #f46f63;
+    width: 100%;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    text-align: center;
+    padding: 1rem 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-text, .hero-image {
+    flex: 1 1 100%;
+    padding: 2rem;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .hero-text p {
+    text-align: justify;
+  }
+
+  .hero-text button {
+    margin: auto;
+  }
+}
+
+/* Prevent layout break on zoom */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Landing Page</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+ 
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Order</a></li>
+        <li><a href="#">Food</a></li>
+        <li><a href="#">Restaurant</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+      <div class="menu-icon">
+        <img src="images/menu-bar.png" alt="Menu icon">
+      </div>
+    </div>
+  </header>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>LOREM IPSUM</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id est vitae dolor rhoncus tristique. 
+        Maecenas metus quam, rhoncus euismod lorem in, sollicitudin viverra eros. Donec dictum luctus quam ut 
+        tristique. Curabitur nec faucibus purus. Quisque congue sem nec justo mollis, in tincidunt erat pretium. 
+        Sed pulvinar, massa ac porta viverra.
+      </p>
+      <button>Click Me</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/img1.jpg" alt="Burger and fries">
+    </div>
+  </section>
+<!-- Image & Text Section -->
+<section class="image-text">
+  <div class="image-grid">
+    <div class="grid-left">
+      <img src="images/img2.jpg" alt="Stage sign">
+      <img src="images/img3.jpg" alt="Street dining">
+    </div>
+    <div class="grid-right">
+      <img src="images/img4.jpg" alt="Food platter">
+    </div>
+  </div>
+
+  <div class="text-box">
+  <p class="small-title">LOREM IPSUM</p>
+  <h2>LOREM IPSUM <br> SET ADEMIR</h2>
+  <a href="#" class="cta-link">
+    Click 
+    <img src="images/img5.png" alt="arrow icon" class="arrow-icon">
+  </a>
+</div>
+
+</section>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuIcon = document.querySelector('.menu-icon');
+    const navLinks = document.querySelector('.nav-links');
+    menuIcon.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
