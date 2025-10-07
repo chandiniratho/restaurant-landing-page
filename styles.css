@@ -52,11 +52,11 @@ img, video {
 
 .nav-links li a {
   text-decoration: none;
-  color: #000; /* true black like the screenshot */
-  font-family: 'Playfair Display', serif; /* matches your screenshot’s font */
-  font-weight: 700; /* bold but not extra heavy */
-  font-size: 1.15rem; /* balanced thickness and proportion */
-  letter-spacing: 2px; /* subtle spacing for elegant look */
+  color: #000; 
+  font-family: 'Playfair Display', serif; 
+  font-weight: 700; 
+  font-size: 1.15rem; 
+  letter-spacing: 2px; 
   transition: color 0.3s ease;
 }
 
@@ -157,8 +157,8 @@ img, video {
 /* Grid of Images */
 .image-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr; /* Left + Right columns */
-  grid-template-rows: repeat(2, 1fr); /* Two rows on left */
+  grid-template-columns: 1fr 1fr; 
+  grid-template-rows: repeat(2, 1fr);
   gap: 1.5rem;
   flex: 1 1 50%;
   
@@ -178,7 +178,7 @@ img, video {
      flex: 1;    
   width: 90%;
   height: 60%;
-  aspect-ratio: 1 / 1;   /* Makes square images like screenshot */
+  aspect-ratio: 1 / 1;   
   object-fit: cover;
   border-radius: 0px;
 }
@@ -227,13 +227,13 @@ img, video {
   gap: 6px; /* space between text and arrow */
   text-decoration: none;
   
-  font-size: 14px; /* adjust if screenshot has different size */
-  color:#111; /* adjust based on your design */
+  font-size: 14px; 
+  color:#111; 
 }
 
 .cta-link .arrow-icon {
-  width: 18px;   /* adjust according to screenshot */
-  height: 18px;  /* keep square for arrow */
+  width: 18px;   
+  height: 18px;  
   object-fit: contain;
 }
 
